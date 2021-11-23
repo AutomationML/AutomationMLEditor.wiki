@@ -20,7 +20,7 @@ and the corresponding view if it is a CAEX 2.15 document. It is possible to tran
 to another CAEX version by clicking on the CAEX button.
 
 It is possible to configure how a document is loaded in the editor preferences in the settings menu.
-
+	
 ![Preferences](Images/EditorPreferences.png)
 
 The editor can always reload the last edited document when started. In addition, a check of the loaded document's
@@ -29,6 +29,8 @@ schema consistency can be performed each time it is loaded.
 In the upper window bar you can see the processing status of the document. A green dot indicates that there are no unsaved changes. Use the folder icon to open the storage location of the document.
 
 ![State](Images/DocumentState.png)
+
+AutomationML documents can also be components of AutomationML containers. How to work with AutomationML containers and edit individual contents is described in the section [Handling AutomationML containers](AMLContainer).
 
 #### 2. Saving a Document
 

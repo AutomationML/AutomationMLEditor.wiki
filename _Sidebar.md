@@ -6,6 +6,7 @@
 **Advanced Usage**
 * [Loading of Web resources](WebResources)
 * [Handling external data](ExternalData)
+* [Handling AutomationML container](AMLContainer)
 
 
 
