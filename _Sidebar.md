@@ -1,10 +1,11 @@
 **Getting Started**
-* [[Install]]
-* [[Layout]]
+* [Installation](Install)
+* [UI Layout](Layout)
 * [First Steps with AutomationML Editor](Basic)
 
 **Advanced Usage**
-* [[WebResources]]
+* [Loading of Web resources](WebResources)
+* [Handling external data](ExternalData)
 
 
 
