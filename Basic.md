@@ -2,14 +2,32 @@
 
 #### 1. Loading a Document
 
-If you want to edit an existing document with the editor, you can start the editor by double-clicking on the file symbol in the Explorer. The prerequisite for this is that the editor is registered for editing the file extensions ".aml" or ".amlx". If the editor has already been started, you can drag'n drop a file symbol into the editor and open it for editing. Otherwise, open the document via the corresponding menu command.
+If you want to edit an existing document with the editor, you can start
+the editor by double-clicking on the file symbol in the Explorer. The prerequisite
+for this is that the editor is registered for editing the file extensions ".aml" or ".amlx".
+If the editor has already been started, you can drag'n drop a file symbol into the editor
+and open it for editing. Otherwise, open the document via the corresponding menu command.
 
-If the loaded file is an AutomationML file, the editor recognises which CAEX version is referenced in the AutomationML document. The detected CAEX version is displayed in the upper right corner of the ![ToolBar](Images/ToolBar.png).
+If the loaded file is an AutomationML file, the editor recognizes which CAEX version is
+referenced in the AutomationML document. The detected CAEX version is displayed in the
+upper right corner of the Main Toolbar.
 
+![ToolBar](Images/Toolbar.png)
+
+The editor adapts its editor properties and layout to the recognized CAEX version.
+The biggest difference that is immediately noticeable is the absence of the AttributeTypeLibrary
+and the corresponding view if it is a CAEX 2.15 document. It is possible to transform a loaded document
+to another CAEX version by clicking on the CAEX button.
+
+It is possible to configure how a document is loaded in the editor preferences in the settings menu.
+
+![Preferences](Images/Editor preferences.png)
+
+The editor can always reload the last edited document when started. In addition, a check of the loaded document's
+schema consistency can be performed each time it is loaded.
 
 #### 2. Saving a Document
 
 
 #### 3. Creation of a new CAEX document 
-
 
