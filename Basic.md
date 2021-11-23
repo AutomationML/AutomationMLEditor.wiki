@@ -26,6 +26,10 @@ It is possible to configure how a document is loaded in the editor preferences i
 The editor can always reload the last edited document when started. In addition, a check of the loaded document's
 schema consistency can be performed each time it is loaded.
 
+In the upper window bar you can see the processing status of the document. A green dot indicates that there are no unsaved changes. Use the folder icon to open the storage location of the document.
+
+![State](Images/DocumentState.png)
+
 #### 2. Saving a Document
 
 
