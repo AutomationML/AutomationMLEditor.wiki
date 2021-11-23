@@ -1,7 +1,7 @@
 **Getting Started**
 * [Installation](Install)
 * [UI Layout](Layout)
-* [First Steps with AutomationML Editor](Basic)
+* [Get Started](Basic)
 
 **Advanced Usage**
 * [Loading of Web resources](WebResources)

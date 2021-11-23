@@ -1,4 +1,4 @@
-# First steps with the AutomationML Editor
+# Get started with the AutomationML Editor
 
 #### 1. Loading a Document
 
