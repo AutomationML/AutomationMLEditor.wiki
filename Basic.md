@@ -1,6 +1,14 @@
 # Get started with the AutomationML Editor
 
-#### 1. Loading a Document
+This topic contains the following sections:
+
+<ul>
+<li><a href="#Loading-a-Document">Loading a Document</a></li>
+<li><a href="#Saving-a-Document">Saving a Document</a></li>
+<li><a href="#Creation-of-a-new-Document">Creation of a new Document</a></li>
+</ul>
+
+#### Loading a Document
 
 If you want to edit an existing document with the editor, you can start
 the editor by double-clicking on the file symbol in the Explorer. The prerequisite
@@ -32,8 +40,12 @@ In the upper window bar you can see the processing status of the document. A gre
 
 AutomationML documents can also be components of AutomationML containers. How to work with AutomationML containers and edit individual contents is described in the section [Handling AutomationML containers](AMLContainer).
 
-#### 2. Saving a Document
+[Back To Top](#Get-started-with-the-AutomationML-Editor)
 
+#### Saving a Document
 
-#### 3. Creation of a new CAEX document 
+[Back To Top](#Get-started-with-the-AutomationML-Editor)
 
+#### Creation of a new Document 
+
+[Back To Top](#Get-started-with-the-AutomationML-Editor)
