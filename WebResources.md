@@ -1,6 +1,13 @@
 # Web Resources used by the AutomationML Editor
 
-#### 1. Resource from the AutomationML Association
+This topic contains the following sections:
+
+<ul>
+<li><a href="#Resource-from-the-AutomationML-Association">Resource from the AutomationML Association</a></li>
+<li><a href="#Resources-from-the-AutomationML-Editor-Repository">Resources from the AutomationML Editor Repository</a></li>
+</ul>
+
+#### Resource from the AutomationML Association
 
 *The reload feature is available since version 5.6.7*
 
@@ -12,7 +19,9 @@ It is possible to reload unloaded web resources when the connection problems are
 
 ![AutomationML Web Resource](Images/AMLWebResource.png)
 
-#### 2. Resources from the AutomationML Editor Repository
+[Back To Top](#Web-Resources-used-by-the-AutomationML-Editor)
+
+#### Resources from the AutomationML Editor Repository
 
 *The reload feature is available since version 5.6.7*
 
@@ -22,3 +31,5 @@ You can see the status of the successful integration in the status bar of the ad
 It is possible to reload unloaded web resources when the connection problems are fixed. To do this, you do not need to restart the editor, you can click on the mentioned icon in the status bar. 
 
 ![AutomationML Editor Repoitory Resource](Images/RepositoryResource.png)
+
+[Back To Top](#Web-Resources-used-by-the-AutomationML-Editor)

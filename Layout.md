@@ -1,6 +1,13 @@
 # UI Layout of the AutomationML Editor
 
-#### 1. Document windows
+This topic contains the following sections:
+
+<ul>
+<li><a href="#Document-windows">Document windows</a></li>
+<li><a href="#Flyouts">Flyouts</a></li>
+</ul>
+
+#### Document windows
 
 The first thing you notice when you start the editor is that the layout is divided into five separate areas or views. These areas reflect the content structure of an AutomationML model with the different library types.
 
@@ -14,4 +21,8 @@ It is, of course, possible to change the arrangement of the views and, for examp
 
 You can set up and save your preferred window layout and read it in again as required via the "View" menu.
 
-#### 2. Flyouts
+[Back To Top](#UI-Layout-of-the-AutomationML-Editor)
+
+#### Flyouts
+
+[Back To Top](#UI-Layout-of-the-AutomationML-Editor)
