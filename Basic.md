@@ -21,7 +21,7 @@ to another CAEX version by clicking on the CAEX button.
 
 It is possible to configure how a document is loaded in the editor preferences in the settings menu.
 
-![Preferences](Images/Editor preferences.png)
+![Preferences](Images/EditorPreferences.png)
 
 The editor can always reload the last edited document when started. In addition, a check of the loaded document's
 schema consistency can be performed each time it is loaded.
