@@ -44,6 +44,23 @@ AutomationML documents can also be components of AutomationML containers. How to
 
 #### Saving a Document
 
+When you save an AutomationML document to a file, the file name is also entered in the document (FileName property in the CAEXFile element). If the document was initialy created with the editor, 
+the modification date is also updated in the SourceDocumentInformation of the editor.
+
+![File](Images/FileSave.png)
+
+You also have the option of saving an AutomaitonML document in an AutomationML container. 
+The special thing about this is that all external files referenced by your document are packed into the container, provided that the editor can identify the storage locations of these files by means of the references.
+More details about how to work with AutomationML containers are described in the section [Handling AutomationML containers](AMLContainer).
+
+If you want to make sure that the changed document is consistent, you should run a consistency check before saving.
+
+You do not have to save an AutomationML document as a single document but can split it into separate parts and save each part in a separate file. This procedure is useful if several documents reference the same libraries. The split points can be set in the editor, for example for the root object of a library.
+
+![File](Images/Split.png)
+
+The reverse process - the rejoining of a split document - is called merging. For a detailed description of the split and merge operations please refer to [Splitting and Merging](SplitMerge).
+
 [Back To Top](#Get-started-with-the-AutomationML-Editor)
 
 #### Creation of a new Document 
