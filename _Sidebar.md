@@ -1,13 +1,13 @@
 **Getting Started**
 * [Installation](Install)
 * [UI Layout](Layout)
-* [Get Started](Basic)
+* [Basic features](Basic)
 
 **Advanced Usage**
-* [Loading of Web resources](WebResources)
 * [Handling external data](ExternalData)
-* [Handling AutomationML container](AMLContainer)
+* [Handling AutomationML containers](AMLContainer)
 * [Splitting and Merging](SplitMerge)
+* [Loading of Web resources](WebResources)
 
 
 
