@@ -2,9 +2,9 @@
 
 #### 1. First Installation
 
-If you are installing the editor for the first time, use the latest [Release](https://github.com/AutomationML/AutomationMLEditor/releases/latest) from this repository, or follow the download link on the AutomationML [tool website](https://www.automationml.org/about-automationml/aml-tools/).
+If you are installing the editor for the first time, use the latest [Release](https://github.com/AutomationML/AutomationMLEditor/releases/latest) from this repository, or follow the download link on the AutomationML [tool website](https://www.automationml.org/about-automationml/aml-tools/). Please note that AutomationML editor version 6.0 and higher requires a license to use all functions. Members of the AutomationML Association receive annual licenses. Non-members can obtain licenses from the AutomationML Association office.
 
-The Editor Installer uses the users local data folder "C:\Users\<username>\AppData\Roaming\AutomationMLEditor\" to store Plug-Ins. 
+The Editor Installer uses the users local data folder *"C:\Users\<username>\AppData\Roaming\AutomationMLEditor\"* to store Plug-Ins. 
 
 #### 2. Installation of Updates
 
