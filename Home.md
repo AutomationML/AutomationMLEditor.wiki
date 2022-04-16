@@ -26,4 +26,5 @@ The number of features and functionalities of the AutomationML editor does not r
 
 Here you will learn about both the basic operation of the AutomationML Editor and some advanced features that the editor offers for editing specific AutomationML-document content. You will also get a brief overview of the plug-ins that are currently available for the AutomationML Editor. Please note that the respective authors are responsible for the content of the plug-ins.
 
+
 [1]: https://raw.githubusercontent.com/AutomationML/AMLEngine2.1/master/img/AutomationML-Logo.png

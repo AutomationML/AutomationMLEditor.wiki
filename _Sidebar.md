@@ -10,5 +10,5 @@
 * [Loading of Web resources](WebResources)
 
 **Insights**
-* [Related Projects](Related)
+* [Development](Related)
 
