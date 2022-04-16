@@ -51,4 +51,6 @@ The AutomationML editor offers some possibilities to customize the appearance of
 two additional dark-modes are available. A dark mode is a night-friendly color theme that mainly focuses on using dimed/grey colors for surface and UI elements.
 Darker colors reflect less light while still providing a great reading experience.
 
+![DarkMode](Images/EditorDark.png)
+
 [Back To Top](#UI-Layout-of-the-AutomationML-Editor)
