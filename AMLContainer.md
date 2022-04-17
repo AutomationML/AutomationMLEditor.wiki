@@ -1,5 +1,12 @@
 # Handling AutomationML Container
 
+This topic contains the following sections:
+
+<ul>
+<li><a href="#Save-to-an-AutomationML-Container">Save to an AutomationML Container</a></li>
+<li><a href="#Add-content-to-an-AutomationML-Container">Add content to an AutomationML Container</a></li>
+</ul>
+
 #### Save to an AutomationML Container
 
 As described in the [Handling external data](ExternalData) section, an AutomationML document may reference additional external data. To save the document and all its referenced files an AutomationML container can be used. A container is a zipped package. It can be created in the save as dialogue. 
@@ -8,8 +15,17 @@ The editor will detect all external references in the document and displays the 
 
 ![External References](Images/ExternalDataContainer.png)
 
-The content of the container can be viewed in the AMLFile view.
+The content of the container can be viewed in the AMLFile view as shown below.
 
 ![Container content](Images/Container1.png)
 
-Please note, that the URI references defined in attributes are updated to package URIs. The document icon in the top toolbar has changed to a container icon. This indicates that the currently edited document is part of a container.
+Please note, that the URI references defined in attributes are updated to package URIs. The document icon in the top toolbar has changed to a container icon. This indicates that the currently edited document is part of a container. 
+You can follow the example yourself by opening this [example container file](Assets/ExternalDataContainer.amlx) with the editor.
+
+[Back To Top](#Handling-AutomationML-Container)
+
+#### Add content to an AutomationML Container
+
+It is possible to add additional documents to an AutomtionML container. You can also switch between different documents while editing. Watch this video to do so.
+
+[Back To Top](#Handling-AutomationML-Container)
