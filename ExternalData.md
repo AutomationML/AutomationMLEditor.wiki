@@ -2,12 +2,12 @@
 
 #### RefURI Attribute Type Editor
 
-References to external data can be inserted in an AutomationML document. For this purpose, an ExternalInterface of the ExternalDataConnector class is attached to an AutomationML object. The ExternalInterface has an attribute of type RefURI with the possibility of referencing external data.  Watch the [example video](https://user-images.githubusercontent.com/6409855/163707274-0aa223b9-dcde-4444-b444-2beda3cd83d8.mp4) with an example model.
+References to external data can be inserted in an AutomationML document. For this purpose, an ExternalInterface of the ExternalDataConnector class is attached to an AutomationML object. The ExternalInterface has an attribute of type **refURI** with the possibility of referencing external data.  Watch the [example video](https://user-images.githubusercontent.com/6409855/163707274-0aa223b9-dcde-4444-b444-2beda3cd83d8.mp4) with an example model.
 
 For references to image files, an image preview is included in the Attribute editor. If a MimeType Attribute is defined, the correct attribute value is automatically inserted.
 
-If a RefURI Attribute value is defined, a double click on the ExternalInterface opens the referenced data using the registered App.
+If a refURI Attribute value is defined, a double click on the ExternalInterface opens the referenced data using the registered Application for the MimeType.
 
-Please note, that the RefURI Value can be defined as a relative or as an absolute URI.
+Please note, that the refURI Value can be defined as a relative or as an absolute URI.
 
 
