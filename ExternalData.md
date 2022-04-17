@@ -14,3 +14,6 @@ Please note, that the refURI Value can be defined as a relative or as an absolut
 
 AutomationML defines specific interface classes for interfacing with other standards such as COLLADA and PlcOpenXML. For these classes the editor provides specific dialogs which also support referencing of individual objects in the documents by attached URI fragments.
 
+In the presented example the selected PlcOpenXML file is parsed for any exported variables. The result is offered to be used in the definition of a variable interface. A global ID is generated and attached as a fragment to the URI reference.
+
+![PlcOpenXML reference](Images/PLC.png)
