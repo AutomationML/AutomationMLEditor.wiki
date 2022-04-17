@@ -28,4 +28,8 @@ You can follow the example yourself by opening this [example container file](Ass
 
 It is possible to add additional documents to an AutomtionML container. You can also switch between different documents while editing. Watch this video to do so.
 
+[Container Example Video](https://user-images.githubusercontent.com/6409855/163717815-6070d8e4-2633-47d9-8e32-928c02e76f20.mp4)
+
+
+
 [Back To Top](#Handling-AutomationML-Container)
