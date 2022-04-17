@@ -62,6 +62,7 @@ The reverse process - the rejoining of a split document - is called merging. For
 When you create a new document, AutomationML standard libraries are automatically inserted, provided you have not switched off this option in the settings. The libraries are specific to the selected CAEX version. The CAEX Version is pre-selected in the settings and set to CAEX 3.0 [cf. Editor Preferences](#Loading-a-Document).
 
 Since version 6.0 it is possible to create a new document either without included standard libraries or with included standard libraries by selecting the corresponding option in the toolbar.
+
 ![CreationOption](Images/CreationOption.png)
 
 A *SourceDocumentInformation* Data element is inserted into the document, specifying the AutomationML Editor as the document source. You can modify or delete this Data element and add your own *SourceDocumentInformation* element [cf. Document Information](#Saving-a-Document). An AutomationML document is required to contain at least one *SourceDocumentInformation* element. 
