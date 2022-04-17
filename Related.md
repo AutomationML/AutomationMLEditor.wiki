@@ -28,7 +28,7 @@ AutomationML Editor is a C# .NET Desktop WPF Application compiled for the [.NET5
 
 #### Other AutomationML development resources
 
-- If you want to learn more about using the Aml.Engine in your own application the [AmlEngine2.1 GitHub project](https://github.com/AutomationML/AMLEngine2.1)offers some sample applications on different aspects of AutomationML. Sample source code a Wiki and an API documentation is provided.
+- If you want to learn more about using the Aml.Engine in your own application the [AmlEngine2.1 GitHub project](https://github.com/AutomationML/AMLEngine2.1) offers some sample applications on different aspects of AutomationML. Sample source code a Wiki and an API documentation is provided.
 
 - If you want to implement export or import interfaces, you can find an executable tutorial under [AMLImportExport](https://github.com/AutomationML/AMLImportExport), which introduces you to different design alternatives as well as the complete source code.
 
