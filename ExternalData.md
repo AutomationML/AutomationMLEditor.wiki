@@ -10,4 +10,7 @@ If a refURI Attribute value is defined, a double click on the ExternalInterface 
 
 Please note, that the refURI Value can be defined as a relative or as an absolute URI.
 
+#### COLLADA and PlcOpenXML Reference Editor
+
+AutomationML defines specific interface classes for interfacing with other standards such as COLLADA and PlcOpenXML. For these classes the editor provides specific dialogs which also support referencing of individual objects in the documents by attached URI fragments.
 
