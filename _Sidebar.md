@@ -1,5 +1,6 @@
 **Getting Started**
 * [Installation](Install)
+* [Licensing](Licensing)
 * [UI Layout](Layout)
 * [Basic features](Basic)
 

@@ -1,8 +1,8 @@
-# Related Projects
+# Development Insights
 
 #### Code Base
 
-AutomationML Editor is a C# .NET Desktop WPF Application compiled for the .NET5 runtime. A .NET6 version is currently not provided as WPF with .NET6 still causes some problems. 
+AutomationML Editor is a C# .NET Desktop WPF Application compiled for the [.NET5 runtime](https://dotnet.microsoft.com/en-us/download/dotnet/5.0). A .NET6 version is currently not provided as WPF with .NET6 still causes some problems as for example the visualization of tool tips. 
 
 #### UI Design
 
@@ -20,6 +20,16 @@ AutomationML Editor is a C# .NET Desktop WPF Application compiled for the .NET5 
 
 - The package [Aml.Enginge.Services.Signing](https://www.nuget.org/packages/Aml.Engine.Services.Signing/) is used to sign AutomationML libraries.
 
-- To support plugin embedding in the AutomationML Editor the packages [Aml.Editor.API](https://www.nuget.org/packages/Aml.Editor.API/), [Aml.Editor.IPC](https://www.nuget.org/packages/Aml.Editor.IPC/) and [Aml.Editor.Plugin](https://www.nuget.org/packages/Aml.Editor.Plugin.Contract/) are used.
+- To support plugin embedding in the AutomationML Editor the packages [Aml.Editor.API](https://www.nuget.org/packages/Aml.Editor.API/) and [Aml.Editor.Plugin](https://www.nuget.org/packages/Aml.Editor.Plugin.Contract/) are used.
+
+- [Aml.Editor.IPC](https://www.nuget.org/packages/Aml.Editor.IPC/) is a package, through which the editor can be used as a client of another application on a local computer. Communication with the editor takes place via an inter-process communication interface implemented with an anonymous pipe. Anonymous pipes provide interprocess communication on a local computer. They offer less functionality than named pipes, but also require less overhead. You cannot use anonymous pipes for communication over a network.
 
 - The editor provides some of the used UI elements also for plugin developers. The [Aml.Toolkit](https://www.nuget.org/packages/Aml.Toolkit/) provides the AML Treeview WPF control. The used [Aml.Skins](https://www.nuget.org/packages/Aml.Skins/) provides icons as the CAEX Icons as well as the colors and styles for the editor's light and dark skins.
+
+#### Other AutomationML development resources
+
+- If you want to learn more about using the Aml.Engine in your own application the [AmlEngine2.1 GitHub project](https://github.com/AutomationML/AMLEngine2.1)offers some sample applications on different aspects of AutomationML. Sample source code a Wiki and an API documentation is provided.
+
+- If you want to implement export or import interfaces, you can find an executable tutorial under [AMLImportExport](https://github.com/AutomationML/AMLImportExport), which introduces you to different design alternatives as well as the complete source code.
+
+- To support the PlugIn development the project [AMLEditorPlugin](https://github.com/AutomationML/AMLEditorPlugin) offers a detailed manual and some example PlugIns. A Sandbox project allows plugin testing in a dummy editor environment.
