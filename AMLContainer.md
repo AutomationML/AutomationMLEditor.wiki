@@ -5,6 +5,7 @@ This topic contains the following sections:
 <ul>
 <li><a href="#Save-to-an-AutomationML-Container">Save to an AutomationML Container</a></li>
 <li><a href="#Add-content-to-an-AutomationML-Container">Add content to an AutomationML Container</a></li>
+<li><a href="#Change-Package-URIs-and-exchange-references">Change Package URIs and exchange references</a></li>
 </ul>
 
 #### Save to an AutomationML Container
@@ -30,6 +31,9 @@ It is possible to add additional documents to an AutomtionML container. You can 
 
 [Container Example Video](https://user-images.githubusercontent.com/6409855/163717815-6070d8e4-2633-47d9-8e32-928c02e76f20.mp4)
 
+[Back To Top](#Handling-AutomationML-Container)
 
+#### Change Package URIs and exchange references
 
+Once you have created an AMLContainer you can change the properties of the parts it contains. For example, you can customize the addresses (URIs) of the package parts. If you change an address of a package that is used in an External Data Reference, the editor automatically adjusts the reference. You can create a new package when editing an External Data Reference (for example, if you want to replace a referenced image file). Please take a look at the following example video.
 [Back To Top](#Handling-AutomationML-Container)
