@@ -2,7 +2,7 @@
 
 #### Code Base
 
-AutomationML Editor is a C# .NET Desktop WPF Application compiled for the [.NET5 runtime](https://dotnet.microsoft.com/en-us/download/dotnet/5.0). A .NET6 version is currently not provided as WPF with .NET6 still causes some problems as for example the visualization of tool tips. 
+AutomationML Editor is a C# .NET Desktop WPF Application compiled for the [.NET6 runtime](https://dotnet.microsoft.com/en-us/download/dotnet/6.0).  
 
 #### UI Design
 
