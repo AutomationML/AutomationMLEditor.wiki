@@ -1,6 +1,6 @@
 **Getting Started**
 * [Installation](Install)
-* [Editor Versions](Editor Versions)
+* [Editor Versions](EditorVersions)
 * [UI Layout](Layout)
 * [Basic features](Basic)
 
