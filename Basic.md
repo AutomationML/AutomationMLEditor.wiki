@@ -17,19 +17,25 @@ If the loaded file is an AutomationML file, the editor recognizes which CAEX ver
 
 ![ToolBar](Images/Toolbar.png)
 
-The editor adapts its editor properties and layout to the recognized CAEX version. The biggest difference that is immediately noticeable is the absence of the *AttributeTypeLibrary* and the corresponding view if it is a CAEX 2.15 document. It is possible to transform a loaded document to another CAEX version by clicking on the CAEX button.
+*AMLEditor Main Toolbar*
 
-It is possible to configure how a document is loaded in the editor preferences in the settings menu.
+The editor adapts its editor properties and layout to the recognized CAEX version. The biggest difference, that is immediately noticeable is the absence of the *AttributeTypeLibrary* and the corresponding view if it is a CAEX 2.15 document. It is possible to transform a loaded document to another CAEX version by clicking on the CAEX button.
+
+It is possible to configure how a document is loaded in the Document preferences in the options menu.
 	
-![Preferences](Images/EditorPreferences.png)
+![Preferences <](Images/EditorPreferences.png)
 
-*Editor Preferences available in Other Settings*
+*Document Preferences available in Options*
 
-The editor can always reload the last edited document when started. In addition, a check of the loaded document's schema consistency can be performed each time it is loaded.
+The editor can always reload the last edited document when started.  If the schema consistency is to be checked when the document is loaded, this can be set via the validation options.
 
-In the upper window bar you can see the processing status of the document. A green dot indicates that there are no unsaved changes. Use the folder icon to open the storage location of the document.
+![Preferences <](Images/ValidationOptions.png)  
 
-![State](Images/DocumentState.png)
+*Validation Options*
+
+In the upper window bar you can see the processing status of the document. A green check mark indicates that there are no unsaved changes. Modified documents are marked with a red dot. Use the folder icon to open the storage location of the document.
+
+![State <](Images/DocumentState.png) 
 
 AutomationML documents can also be components of AutomationML containers. How to work with AutomationML containers and edit individual contents is described in the section [Handling AutomationML containers](AMLContainer).
 
@@ -37,9 +43,9 @@ AutomationML documents can also be components of AutomationML containers. How to
 
 #### Saving a Document
 
-When you save an AutomationML document to a file, the file name is also entered in the document (*FileName* property in the *CAEXFile* element). If the document was initially created with the editor,  the modification date is also updated in the *SourceDocumentInformation* of the editor.
+When you save an AutomationML document to a file, the file name is also entered in the document (*`FileName`* property in the *CAEXFile* element). If the document was initially created with the editor,  the modification date is also updated in the *SourceDocumentInformation* of the editor.
 
-![FileSave](Images/FileSave.png)
+![FileSave](Images/FileSave.png) 
 
 *Document Information assigned to the CAEXFile*
 
@@ -59,14 +65,15 @@ The reverse process - the rejoining of a split document - is called merging. For
 
 #### Creation of a new Document 
 
-When you create a new document, AutomationML standard libraries are automatically inserted, provided you have not switched off this option in the settings. The libraries are specific to the selected CAEX version. The CAEX Version is pre-selected in the settings and set to CAEX 3.0 [cf. Editor Preferences](#Loading-a-Document).
+When a new document is created, it is initially without any content. Up to Editor version 6.1.x, it is possible to automatically insert the AutomationML standard libraries when creating a new document, provided you have not switched off this option in the options. The libraries are specific to the selected CAEX version. The CAEX Version is pre-selected in the settings and set to CAEX 3.0 [cf. Editor Preferences](#Loading-a-Document).  In the File menu, the options for integrating the standard libraries or creating without content are available.
 
-Since version 6.0 it is possible to create a new document either without included standard libraries or with included standard libraries by selecting the corresponding option in the toolbar.
+![CreationOption](Images/CreationOption.png) 
 
-![CreationOption](Images/CreationOption.png)
+*Creation of a new document up to version 6.1* 
 
-A *SourceDocumentInformation* Data element is inserted into the document, specifying the AutomationML Editor as the document source. You can modify or delete this Data element and add your own *SourceDocumentInformation* element [cf. Document Information](#Saving-a-Document). An AutomationML document is required to contain at least one *SourceDocumentInformation* element. 
+Please note that since version 6.2, it is no longer possible to integrate AutomationML standard libraries in this way. Standard libraries are now only possible by inserting corresponding external references. This version also includes additional options for creating an AutomationML document. A description of the options can be found at [Using external sources](UsingExternals)
 
+A `SourceDocumentInformation` Data element is automatically inserted into each new document, specifying the AutomationML Editor as the document source. You can modify or delete this Data element and add your own `SourceDocumentInformation` element [cf. Document Information](#Saving-a-Document). An AutomationML document is required to contain at least one `SourceDocumentInformation` element. Since version 6.2, it has been possible to publish AutomationML documents. In this case, a specific `SourceDocumentInformation` element can be added to the document with which the document identifies itself. This information includes, for example, the publication location of the document. This feature as well as other things relevant to the publication are explained in the  [Publishing](Publish) section.
 
 [Back To Top](#Get-started-with-the-AutomationML-Editor)
 
