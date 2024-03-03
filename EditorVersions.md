@@ -17,7 +17,11 @@ Version 6 is the next generation software and can be used in full for test purpo
 
 #### Version 6.2
 
-This version introduces a significant change with regard to the use of class and attribute type libraries provided by the AutomationML Association. Such libraries are integrated via external references and are no longer contained directly in the edited AutomationML document.  The editor has new dialogs and views for the integration and use of these libraries. This procedure offers greater protection against unintentional changes and better version control. New functions of the editor support the AutomationML-compliant development and versioning of libraries as well as their publication and signing. The AutomationML provided publication [Conventions for the modeling of AutomationML libraries](https://www.automationml.org/wp-content/uploads/2023/11/Conventions-for-modelling-AutomationML-libraries-V1.0.0-external.pdf) explains the requirements for the conformity of libraries. 
+This version introduces a significant change with regard to the use of class and attribute type libraries provided by the AutomationML Association. Such libraries are integrated via external references and are no longer imported into the edited AutomationML document.  The editor has new dialogs and views for the integration and use of external libraries. This procedure offers greater protection against unintentional changes and better version control. 
+
+In addition to the library server provided by AutomationML, company-owned or private file servers can also be configured and used for the distribution of libraries. Currently only servers, supporting WebDAV(https) can communicate with the Editor.
+
+New functions of the editor support the AutomationML-compliant development and versioning of libraries as well as their publication and signing. The AutomationML provided publication [Conventions for the modeling of AutomationML libraries](https://www.automationml.org/wp-content/uploads/2023/11/Conventions-for-modelling-AutomationML-libraries-V1.0.0-external.pdf) explains the requirements for the conformity of libraries. 
 
 The direct integration of libraries, which are also offered on the [AutomationML download page](https://www.automationml.org/download-archive/), can still be carried out for a transitional period via the menu item *`Import->From AutomationML`*. This function must be activated via a button in the main toolbar. 
 
