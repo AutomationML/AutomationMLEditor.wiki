@@ -79,4 +79,8 @@ A `SourceDocumentInformation` Data element is automatically inserted into each n
 
 #### Import libraries into a Document
 
+Since editor version 6.2, the import function can only be used to a limited extent. The ability to import AutomationML libraries from the AutomationML download website is no longer available by default. This function is only available in older versions or if access to external library servers is disabled. Importing is only possible from locally stored documents.
+
+You can import selected libraries from one or more AutomationML documents in the import dialog. You can choose whether a library with the same name that is already contained in the document should be replaced by the import. If there are different AutomationML and CAEX versions, it is possible to transform the version.
+
 [Back To Top](#Get-started-with-the-AutomationML-Editor)
