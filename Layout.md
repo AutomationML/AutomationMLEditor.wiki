@@ -9,6 +9,7 @@ This topic contains the following sections:
 <li><a href="#Flyouts">Flyouts</a></li>    
 <li><a href="#Color-themes">Color themes</a></li>
 </ul>
+
 #### Document windows
 
 The first thing you notice when you start the editor is that the layout is divided into five separate areas or views. These areas reflect the content structure of an AutomationML model with the different library types.
