@@ -76,7 +76,7 @@ On the left side of the main window the general document properties, named as **
 
 On the right side you can find the standard attributes of an object, named as **Header**, the additional **Attributes** and an overview about **Relations** with assigned objects.
 
-![Flyouts](Images/Flyouts.png) 
+![Flyouts](Images/flyouts.png) 
 
 *Windows, docked at left- and right sides*
 
