@@ -11,8 +11,6 @@ This topic contains the following sections:
 <li><a href="#Outsourcing-of-libraries">Outsourcing of libraries</a></li>
 <li><a href="#Publication-of-AutomationML-files">Publication of AutomationML files</a></li>
 </ul>
-
-
 #### External sources
 
 CAEX explicitly supports accessing external CAEX files by means of the CAEX element “`ExternalReference`”. Regarding ExternalReferences, the following provisions apply:
@@ -39,33 +37,59 @@ The editor also supports the upload of AutomationML files to a configured file s
 
 The configuration dialog for an AutomationML file server can be called up in several ways. One option is to call it up via the options dialog. Other options can be found in the dialogs for retrieving external documents and in the publishing dialog, both by clicking a button at the top of the window. The name of the selected file server for the file download or upload is also displayed there. 
 
-![Library Manager](Images/LibraryManagement.png)
+![Library Manager](Images/LibraryManagement.png) 
 
 *Server Configuration from the Options Dialog*
 
-![WindowButton](Images/ServerDialog.png)
+![WindowButton](Images/ServerDialog.png) 
 
 *Server Configuration from the Upload/Download Dialog*
 
 The configuration of the standard AutomationML file server cannot be changed. The following image shows an example configuration of a company's own file server. 
 
-![Configuration](Images/ServerProfile.png)
+![Configuration](Images/ServerProfile.png) 
 
 *Server Configuration Dialog*
 
-Only read-only access rights are required in the server profile. If write access is required, for example for publication, a login dialog is displayed for entering the credentials. The profile consists of a basic profile with the server name and, if necessary, a port number. A base path and a global user ID can also be specified. Password protection is possible but not recommended, as it is then not possible to create an accessible URI for the reference to an external AutomationML file. Additional folder profiles must be configured for each document type. These can either use the global user profile or be configured with separate user IDs.  It is possible to assign a folder profile to a specific AutomationML Edition.  A server profile can be saved. All saved profiles are loaded when the Editor is started. 
+In this server profile, read-only access rights are configured.  To search and select AutomationML files, only read-access rights are needed.  Write-access rights are only required, when documents are uploaded to the file server in the publication dialog.  The standard AutomationML  file server is configured with a read-only server profile and a write enabled profile. The write-enabled profile requires the entry of a user name and password for write access. All persons and organizations that are registered for access to the AutomationML NextCloud server are authorized. 
+
+Each server profile consists of a basic profile with the server name and, if necessary, a port number. A base path and a global username can also be specified. Password protection is possible but not recommended for read-only profiles, as it is then not possible to share a file by an accessible URI. The file server can manage AutomationML files with special content (categorized as specific document types like library only documents or example documents).  To distinguish document content, additional folder profiles must be configured for each document type. These can either use the base user authentication or be configured with separate usernames and passwords.  It is also possible to assign a folder profile to a specific AutomationML Edition.  A server profile can be saved, whereby all passwords are saved in encrypted form.  All saved profiles are loaded when the Editor is started.
 
 [Back To Top](#Using-External-Sources)
 
 #### Adding references to external libraries
 
+References to external libraries can be added in the 'Library-Selection' dialog. The dialog is opened via the *AddReference* menu item in the *File* menu. All files published on the activated file server that are classified as library documents and are compatible with the AutomationML Edition currently in use are displayed.
+
+![Selection](Images/LibrarySelection.png) 
+
+*Library Selection and Referencing Dialog*
+
+If the file names correspond to the conventions for naming AutomationML files, the displayed collection can be filtered according to the criteria encoded in the file name. A selected file can be inserted once as a reference in the current document. The download URI and the alias name are generated. The alias name can be changed to a more compact form, as long as it is unique in the document. The content of a selected file can be made visible clicking the [*Preview-Button*](Layout#Preview-windows).
+
 [Back To Top](#Using-External-Sources)
 
 #### Open documents from external sources
 
+The *Open* menu item in the *File* menu provides two new alternatives to open and edit documents, provided by an activated file server. External collections are AutomationML files which already contain one or more included external references to AutomationML libraries. External examples are documents, modeling use cases for specific AutomationML libraries.
+
+![Open](Images/OpenExternal.png) 
+
+*Open external documents*
+
 [Back To Top](#Using-External-Sources)
 
 #### Displaying and using content from external sources
+
+The *View Externals* menu item in the *View* menu allows to load views of all documents, referenced in *ExternalReference* elements of the document. The Documents are identified by the defined alias names, followed by the alias separator.
+
+![View](Images/ViewExtern.png) 
+
+*View external documents*
+
+The check box is three state. A box with a check mark indicates, that all libraries in a document are already viewed. A box with a minus sign indicates, that some library views have been closed but not all. An empty check box indicates, that all library views are closed. Unchecking will close all library views.
+
+External libraries are viewed in read-only windows. How to work with external library views, showing some examples, is explained in the [Layout](Layout) section.
 
 [Back To Top](#Using-External-Sources)
 
