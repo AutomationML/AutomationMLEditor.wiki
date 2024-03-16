@@ -11,6 +11,7 @@ This topic contains the following sections:
 <li><a href="#Outsourcing-of-libraries">Outsourcing of libraries</a></li>
 <li><a href="#Publication-of-AutomationML-files">Publication of AutomationML files</a></li>
 </ul>
+
 #### External sources
 
 CAEX explicitly supports accessing external CAEX files by means of the CAEX element “`ExternalReference`”. Regarding ExternalReferences, the following provisions apply:
