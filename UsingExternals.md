@@ -10,6 +10,7 @@ This topic contains the following sections:
 <li><a href="#Displaying-and-using-content-from-external-sources">Displaying and using content from external sources</a></li>
 <li><a href="#Outsourcing-of-libraries">Outsourcing of libraries</a></li>
 </ul>
+
 #### External sources
 
 CAEX explicitly supports accessing external CAEX files by means of the CAEX element “`ExternalReference`”. Regarding ExternalReferences, the following provisions apply:
@@ -88,7 +89,7 @@ The *View Externals* menu item in the *View* menu allows to load views of all do
 
 The check box is three state. A box with a check mark indicates, that all libraries in a document are already viewed. A box with a minus sign indicates, that some library views have been closed but not all. An empty check box indicates, that all library views are closed. Unchecking will close all library views.
 
-External libraries are viewed in read-only windows. How to work with external library views, showing some examples, is explained in the [Layout](Layout) section.
+External libraries are viewed in read-only windows. How to work with external library views, showing some examples, is explained in the [Layout](Layout#External-source-windows) section.
 
 [Back To Top](#Using-External-Sources)
 
