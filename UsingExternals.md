@@ -9,7 +9,6 @@ This topic contains the following sections:
 <li><a href="#Open-documents-from-external-sources">Open documents from external sources</a></li>
 <li><a href="#Displaying-and-using-content-from-external-sources">Displaying and using content from external sources</a></li>
 <li><a href="#Outsourcing-of-libraries">Outsourcing of libraries</a></li>
-<li><a href="#Publication-of-AutomationML-files">Publication of AutomationML files</a></li>
 </ul>
 #### External sources
 
@@ -85,7 +84,7 @@ The *View Externals* menu item in the *View* menu allows to load views of all do
 
 ![View](Images/ViewExtern.png) 
 
-*View external documents*
+ *View external documents*
 
 The check box is three state. A box with a check mark indicates, that all libraries in a document are already viewed. A box with a minus sign indicates, that some library views have been closed but not all. An empty check box indicates, that all library views are closed. Unchecking will close all library views.
 
@@ -95,9 +94,13 @@ External libraries are viewed in read-only windows. How to work with external li
 
 #### Outsourcing of libraries
 
-[Back To Top](#Using-External-Sources)
+If you want to replace class or type libraries in an AutomationML document with external references, use the Outsource function, available via the *Outsource libraries* menu item in the *File* menu. This function analyzes the dependencies of the libraries contained in the document, groups the libraries into collections and searches for suitable external documents for each collection. The *signed version* and *current version* column for each analyzed library indicates whether the external library is an identical version of the library used. Libraries that are not externally accessible are combined into a separate group. This group can be further subdivided. The associated libraries can also be outsourced or remain in the document.
 
-#### Publication of AutomationML files
+![View](Images/Outsource.png) 
+
+*Outsource Dialog*
+
+The grouped libraries are organized topologically. If a group member is selected, the required properties of a link to the external document are generated and displayed. The Outsource function is based on the split function. Externally available libraries are removed from the document and replaced by external references.
 
 [Back To Top](#Using-External-Sources)
 

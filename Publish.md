@@ -3,22 +3,47 @@
 This topic contains the following sections:
 
 <ul>
-<li><a href="#Publishing-classes-and-attribute-type-libraries">Publishing classes and attribute type libraries</a></li>
-<li><a href="#Publishing-external-reference-collections">Publishing document reference collections</a></li>
-<li><a href="#Publishing-example-documents">Publishing example documents</a></li>
+<li><a href="#Publication-requirements">Publication requirements</a></li>
+<li><a href="#Review-of-library-modeling-conventions">Review of library modeling conventions</a></li>
+<li><a href="#Review-protocol">Review protocol</a></li>
+<li><a href="#Publish-a-document">Publish a document</a></li>
 </ul>
 
-#### Publishing classes and attribute type libraries
+#### Publication requirements
+
+To publish a document, write access rights are required for the selected file server. To publish to the AutomationML file server, select the AutomationML server profile with write access and add your login information for the AutomationML NextCloud. 
+
+![Server](Images/WriteServer.png)
+
+*AutomationML server profile with write access* 
+
+For publication, the document must have identifying attributes from which the file name is composed. Depending on the document type and publication location, different restrictions apply to the attribute values. Stricter rules apply to publication on the AutomationML file server.
+
+![Server](Images/DocumentIdent.png) 
+
+*Identification of published documents*
 
 [Back To Top](#Publishing)
 
-#### Publishing external reference collections
+#### Review of library modeling conventions
+
+AutomationML has defined conventions for the modeling of libraries. These include mandatory and recommended conventions. Before publication, compliance with the AutomationML standard and compliance with the mandatory conventions are checked. Recommended conventions are checked, but are not reported as errors. 
+
+![Review](Images/Review.png) 
+
+*Review of modelling conventions*
 
 [Back To Top](#Publishing)
 
-#### Publishing example documents
+#### Review protocol
 
 [Back To Top](#Publishing)
+
+#### Publishing a document
+
+[Back To Top](#Publishing)
+
+
 
 
 
