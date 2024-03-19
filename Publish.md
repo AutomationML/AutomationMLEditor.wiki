@@ -26,7 +26,7 @@ For publication, the document must have identifying attributes from which the fi
 
 #### Review of library modeling conventions
 
-AutomationML has defined conventions for the modeling of libraries. These include mandatory and recommended conventions. Before publication, compliance with the AutomationML standard and compliance with the mandatory conventions are checked. Recommended conventions are also checked, but are not reported as errors. 
+AutomationML has defined conventions for the modeling of libraries. These include mandatory and recommended conventions. Before publication, compliance with the AutomationML standard and compliance with the mandatory conventions are checked. Recommended conventions can also be checked, but are reported as a note rather than an error.  
 
 ![Review](Images/Review.png) 
 *Review of modelling conventions*
