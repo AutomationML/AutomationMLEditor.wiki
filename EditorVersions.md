@@ -2,8 +2,7 @@
 
 #### Version 5.6.x
 
-Version (V. 5.6.x) is the last available version which provides unrestricted features, but will not be further developed. Version 5.6.x updates are provided when
-one of the resources used is updated, so that valid AutomationML documents can still be edited with this version.
+Version (V. 5.6.x) is the last available version which provides unrestricted features, but will not be further developed. Version 5.6.x updates are provided when one of the resources used is updated, so that valid AutomationML documents can still be edited with this version.
 
 #### Version 6.0
 
@@ -17,9 +16,9 @@ Version 6 is the next generation software and can be used in full for test purpo
 
 #### Version 6.2
 
-This version introduces a significant change with regard to the use of class and attribute type libraries provided by the AutomationML Association. Such libraries are integrated via external references and are no longer imported into the edited AutomationML document.  The editor has new dialogs and views for the integration and use of external libraries. This procedure offers greater protection against unintentional changes and better version control. 
+This version introduces a significant change with regard to the use of class and attribute type libraries provided by the AutomationML Association, according to [Conventions for the modelling of AutomationML libraries](https://www.automationml.org/wp-content/uploads/2023/11/Conventions-for-modelling-AutomationML-libraries-V1.0.0-external.pdf). Such libraries are integrated via external references and are no longer imported into the edited AutomationML document.  The editor has new dialogs and views for the integration and use of external libraries. This procedure offers greater protection against unintentional changes and better version control. 
 
-In addition to the library server provided by AutomationML, company-owned or private file servers can also be configured and used for the distribution of libraries. Currently only servers, supporting WebDAV(https) can communicate with the Editor.
+The most important improvement in version 6.2 is the distribution of AutomationML libraries via a publicly accessible file server and the integration of the libraries via external references. The editor contains a preconfigured access to the **AutomationML NextCloud** as a file server. However, it is also possible to use a company-owned or privately used file server as long as it is accessible via the WebDAV/Https network protocol. All configured servers can also be used in parallel.
 
 New functions of the editor support the AutomationML-compliant development and versioning of libraries as well as their publication and signing. The AutomationML provided publication [Conventions for the modeling of AutomationML libraries](https://www.automationml.org/wp-content/uploads/2023/11/Conventions-for-modelling-AutomationML-libraries-V1.0.0-external.pdf) explains the requirements for the conformity of libraries. 
 
