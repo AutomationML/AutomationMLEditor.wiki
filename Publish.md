@@ -6,8 +6,9 @@ This topic contains the following sections:
 <li><a href="#Publication-requirements">Publication requirements</a></li>
 <li><a href="#Review-of-library-modeling-conventions">Review of library modeling conventions</a></li>
 <li><a href="#Review-protocol">Review protocol</a></li>
-<li><a href="#Publish-a-document">Publish a document</a></li>
+<li><a href="#Publishing-a-document">Publishing a document</a></li>
 </ul>
+
 
 #### Publication requirements
 
@@ -47,9 +48,16 @@ If all corrections have been made, the test must be repeated.
 #### Publishing a document
 
 If all checks have been completed without errors, the document can be published. If the document contains a new version of an already published library, both the new document and the already published document are uploaded to the server, as the relationship between the versions means that this document has also been changed. The libraries contained in the uploaded documents are signed for publication on the AutomationML file server. Signing is optional for user-defined libraries with a different publication target. Modified, already published versions are replaced and get a new signature. The previous unmodified versions will still be recognized as verified.
-![Publish](Images/PublishDoc.png) 
 
+![Publish](Images/PublishDoc.png) 
 *Publishing*
+
+If a library document is published, the libraries it contains are automatically signed if the AutomationML file server is selected as the destination. Signing is optional for user-defined libraries with a different destination. A key pair with an encryption method specified by the editor is required for signing. A corresponding dialog opens to generate the key or to load an existing key.
+
+![Sign](Images/Sign.png) 
+*Signing*
+
+If the server used manages an index of published libraries, the signature can be entered there. Otherwise, it is also possible to insert the signature in the header of the library element in the CAEX file. In the latter case, the signature can also be verified by the editor or even 3d party applications (if the Aml.Engine is used) without access to the server.
 
 [Back To Top](#Publishing)
 
