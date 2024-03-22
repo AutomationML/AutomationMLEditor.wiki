@@ -57,7 +57,7 @@ If a library document is published, the libraries it contains are automatically 
 ![Sign](Images/Sign.png) 
 *Signing*
 
-If the server used manages an index of published libraries, the signature can be entered there. Otherwise, it is also possible to insert the signature in the header of the library element in the CAEX file. In the latter case, the signature can also be verified by the editor or even 3d party applications (if the Aml.Engine is used) without access to the server.
+If the server used manages an index of published libraries, the signature can be saved there. Otherwise, it is also possible to insert the signature in the header of the library element in the CAEX file. In the latter case, the signature can also be verified by the editor or even 3d party applications (if the Aml.Engine is used) without access to the server.
 
 [Back To Top](#Publishing)
 
