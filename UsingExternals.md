@@ -9,6 +9,7 @@ This topic contains the following sections:
 <li><a href="#Open-documents-from-external-sources">Open documents from external sources</a></li>
 <li><a href="#Displaying-and-using-content-from-external-sources">Displaying and using content from external sources</a></li>
 <li><a href="#Outsourcing-of-libraries">Outsourcing of libraries</a></li>
+<li><a href="#Find-published-classes">Find published classes</a></li>
 </ul>
 
 #### External sources
@@ -85,7 +86,7 @@ The *View Externals* menu item in the *View* menu allows to load views of all do
 
 ![View](Images/ViewExtern.png) 
 
- *View external documents*
+*View external documents*
 
 The check box is three state. A box with a check mark indicates, that all libraries in a document are already viewed. A box with a minus sign indicates, that some library views have been closed but not all. An empty check box indicates, that all library views are closed. Unchecking will close all library views.
 
@@ -102,6 +103,24 @@ If you want to replace class or type libraries in an AutomationML document with 
 *Outsource Dialog*
 
 The grouped libraries are organized topologically. If a group member is selected, the required properties of a link to the external document are generated and displayed. The Outsource function is based on the split function. Externally available libraries are removed from the document and replaced by external references.
+
+[Back To Top](#Using-External-Sources)
+
+#### Find published classes
+
+Classes and attribute types in publicly accessible libraries can be found and used directly via a new search function. The *Find class online* function is available via the background menu of the library windows and when selecting an existing class or attribute type.
+
+![View](Images/FindOnline.png) 
+
+*Find published classes online*
+
+The file server can be selected in the search window. The server must have a repository of all published classes. Searches are carried out using the name of the class or attribute type; similar terms are also found if a tolerance (defined using the slider) is used for the search. Two methods are offered for the similarity search, one search uses text comparison and editing operations and the second searches for phonetically similar terms.
+
+![View](Images/FindDialog.png) 
+
+If the term you are looking for is found, the library can be integrated via an external reference.
+
+*Search and use the online catalog*
 
 [Back To Top](#Using-External-Sources)
 
