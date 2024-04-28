@@ -4,7 +4,7 @@
 
 ---
 
-## Welcome to the AutomationMLEditor wiki!
+## Welcome to the AutomationMLEditor Wiki!
 
 #### What is the AutomationML Editor
 
