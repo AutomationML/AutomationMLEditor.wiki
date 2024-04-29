@@ -6,11 +6,13 @@ This topic contains the following sections:
 <li><a href="#External-sources">External sources</a></li>
 <li><a href="#Configuration-of-AutomationML-file-servers">Configuration of AutomationML file servers</a></li>
 <li><a href="#Adding-references-to-external-libraries">Adding references to external libraries</a></li>
+<li><a href="#Define-new-library-versions">Define new library versions</a></li>
 <li><a href="#Open-documents-from-external-sources">Open documents from external sources</a></li>
 <li><a href="#Displaying-and-using-content-from-external-sources">Displaying and using content from external sources</a></li>
 <li><a href="#Outsourcing-of-libraries">Outsourcing of libraries</a></li>
 <li><a href="#Find-published-classes">Find published classes</a></li>
 </ul>
+
 
 #### External sources
 
@@ -67,6 +69,16 @@ References to external libraries can be added in the 'Library-Selection' dialog.
 *Library Selection and Referencing Dialog*
 
 If the file names correspond to the conventions for naming AutomationML files, the displayed collection can be filtered according to the criteria encoded in the file name. A selected file can be inserted once as a reference in the current document. The download URI and the alias name are generated. The alias name can be changed to a more compact form, as long as it is unique in the document. The content of a selected file can be made visible clicking the [*Preview-Button*](Layout#Preview-windows).
+
+If the *Add Reference-Button* is clicked, the selected library is included as an ExternalReference into the current document. If the *Create New Version-Button* is clicked, a new version of the selected document is created. To define the new version numbers for the libraries in the document, a define library versions dialog is shown. 
+
+[Back To Top](#Using-External-Sources)
+
+#### Define new library versions
+
+Library versions can be defined for a document that is selected in the "Add reference" dialog. New versions must be defined for the document and all libraries in the document. If the versioned document is only to define extensions for the libraries, the extension must be named.
+
+![Versions](Images/LibraryVersions.png) 
 
 [Back To Top](#Using-External-Sources)
 
