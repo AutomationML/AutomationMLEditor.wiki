@@ -7,8 +7,17 @@ AutomationML Editor is a C# .NET Desktop WPF Application compiled for the [.NET8
 #### UI Design
 
 - The AutomationML Editor uses [MahApps.Metro](https://github.com/MahApps/MahApps.Metro/). MapApps.Metro is a framework that can be used to develop a Metro or Modern user interface for WPF applications with little effort.
+- Most of UI Icons are provided by [MahApps.Metro.IconPacks](https://github.com/MahApps/MahApps.Metro.IconPacks). This IconPacks library contains controls, markup extensions and converters to use icons in a simple way.
 - Also, the product [Ultimate UI for WPF](https://www.infragistics.com/products/wpf) is used. As a main component of the interface, the WPF Dockmanager is used from this.
 - The WPF-based text editor component [Avalon Edit](https://github.com/icsharpcode/AvalonEdit) used in SharpDevelop is used by the editor and the XML viewer PlugIn to visualize XML content.
+
+#### Model Building and Retrieval
+
+- The AutomationML Editor uses [UnitsNet](https://github.com/angularsen/UnitsNet/blob/master/README.md). This package supports the definition of Attribute Units and provides value conversion for a given quantity. Units can be selected from the International System of Units (SI) or additional Unit Systems.
+- The used AutomationML signature service is implemented with [BouncyCastle.NET](https://www.bouncycastle.org/). BouncyCastle.NET is a popular cryptography library for .NET.
+- The [html-agility-pack](https://html-agility-pack.net/) is used to parse the AutomationML download pages. This packase is a .NET code library that allows you to parse "out of the web" HTML files. The parser is very tolerant with "real world" malformed HTML. The object model is very similar to what proposes System.Xml, but for HTML documents (or streams).
+- The [WebDAV-Client](https://github.com/stefh/WebDAV-Client) is used to access shared files on a remote location. This package is an easy-to-use async WebDAV client for .NET, .NETStandard, Blazor-WASM and Portable based on https://github.com/skazantsev/WebDavClient.
+- Access to the AutomationML GitHub repository is provided by [octokit](https://github.com/octokit/octokit.net). This packages is an async-based GitHub API client library for .NET and .NET Core.
 
 #### Related Packages
 
