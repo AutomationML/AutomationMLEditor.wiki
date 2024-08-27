@@ -6,7 +6,7 @@ AutomationML Editor is a C# .NET Desktop WPF Application compiled for the [.NET8
 
 #### UI Design
 
-- The AutomationML Editor uses [MahApps.Metro](https://github.com/MahApps/MahApps.Metro/). MapApps.Metro is a framework that can be used to develop a Metro or Modern user interface for WPF applications with little effort.
+- The AutomationML Editor uses [MahApps.Metro](https://github.com/MahApps/MahApps.Metro/). MapApps.Metro is a framework that can be used to develop a Metro or Modern user interface for WPF applications with little effort; [MIT License](https://github.com/MahApps/MahApps.Metro/?tab=MIT-1-ov-file).
 - Most of UI Icons are provided by [MahApps.Metro.IconPacks](https://github.com/MahApps/MahApps.Metro.IconPacks). This IconPacks library contains controls, markup extensions and converters to use icons in a simple way.
 - Also, the product [Ultimate UI for WPF](https://www.infragistics.com/products/wpf) is used. As a main component of the interface, the WPF Dockmanager is used from this.
 - The WPF-based text editor component [Avalon Edit](https://github.com/icsharpcode/AvalonEdit) used in SharpDevelop is used by the editor and the XML viewer PlugIn to visualize XML content.
