@@ -8,7 +8,7 @@ AutomationML Editor is a C# .NET Desktop WPF Application compiled for the [.NET8
 
 - The AutomationML Editor uses [MahApps.Metro](https://github.com/MahApps/MahApps.Metro/). MapApps.Metro is a framework that can be used to develop a Metro or Modern user interface for WPF applications with little effort; [MIT License](https://github.com/MahApps/MahApps.Metro/?tab=MIT-1-ov-file#readme).
 - Most of UI Icons are provided by [MahApps.Metro.IconPacks](https://github.com/MahApps/MahApps.Metro.IconPacks). This IconPacks library contains controls, markup extensions and converters to use icons in a simple way; [MIT License](https://github.com/MahApps/MahApps.Metro.IconPacks?tab=MIT-1-ov-file#readme).
-- The [Ultimate UI for WPF](https://www.infragistics.com/products/wpf) product is used for the basic layout of the editor and other UI elements. The main component of this library is the WPF Docking Manager for window management; [Legal Information](https://www.infragistics.com/legal/license/igultimate-la). For software development of the AutomationML editor, a valid development license has to be purchased.
+- The [Ultimate UI for WPF](https://www.infragistics.com/products/wpf) product is used for the basic layout of the editor and other UI elements. The main component of this library is the WPF Docking Manager for window management. For software development of the AutomationML editor, a valid development license has to be purchased. 
 - The WPF-based text editor component [Avalon Edit](https://github.com/icsharpcode/AvalonEdit) used in SharpDevelop is used by the editor and the XML viewer PlugIn to visualize XML content; [MIT License](https://github.com/icsharpcode/AvalonEdit?tab=MIT-1-ov-file#readme).
 
 #### Model Building and Retrieval
