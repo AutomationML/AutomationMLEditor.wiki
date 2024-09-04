@@ -13,7 +13,6 @@ AutomationML Editor is a C# .NET Desktop WPF Application compiled for the [.NET8
 
 #### Model Building and Retrieval
 
-- The AutomationML Editor uses [UnitsNet](https://github.com/angularsen/UnitsNet/blob/master/README.md). This package supports the definition of Attribute Units and provides value conversion for a given quantity. Units can be selected from the International System of Units (SI) or additional Unit Systems; [MIT-0 License](https://github.com/angularsen/UnitsNet/tree/master?tab=MIT-0-1-ov-file#readme).
 - The used AutomationML signature service is implemented with [BouncyCastle.NET](https://www.bouncycastle.org/). BouncyCastle.NET is a popular cryptography library for .NET; [MIT License](https://github.com/bcgit/bc-csharp?tab=MIT-1-ov-file#readme).
 - The [html-agility-pack](https://html-agility-pack.net/) is used to parse the AutomationML download pages. This packase is a .NET code library that allows you to parse "out of the web" HTML files. The parser is very tolerant with "real world" malformed HTML. The object model is very similar to what proposes System.Xml, but for HTML documents (or streams); [MIT License](https://github.com/zzzprojects/html-agility-pack/?tab=MIT-1-ov-file#readme).
 - The [WebDAV-Client](https://github.com/stefh/WebDAV-Client) is used to access shared files on a remote location. This package is an easy-to-use async WebDAV client for .NET, .NETStandard, Blazor-WASM and Portable based on https://github.com/skazantsev/WebDavClient; [MIT License](https://github.com/stefh/WebDAV-Client?tab=MIT-1-ov-file#readme).
